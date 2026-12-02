@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HalfScreen Photo</string>
+    <string name="accessibility_service_description">Automaticky přepne displej do režimu rozdělené obrazovky a spustí zvolenou aplikaci ve spodní polovině pod vaší fotografií.</string>
+</resources>
